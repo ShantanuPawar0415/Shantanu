@@ -2,6 +2,8 @@ import React, { useState } from 'react';
 import { ArrowRight, Sparkles, CheckCircle2, MessageSquare, MapPin, Smartphone, TrendingUp, MoveHorizontal, PhoneCall } from 'lucide-react';
 import { PortfolioConfig } from '../types';
 import { Logo } from './Logo';
+import caseStudy1Img from '../assets/images/web_case_study_1_1784814502063.jpg';
+import shantanuProfileImg from '../assets/images/shantanu_pawar_profile_1784822762058.jpg';
 
 interface HeroProps {
   config: PortfolioConfig;
@@ -111,7 +113,7 @@ export const Hero: React.FC<HeroProps> = ({ config, onOpenContact, onOpenEstimat
             {/* Developer Headshot Avatar Card */}
             <div className="pt-6 flex items-center justify-center lg:justify-start gap-4 border-t border-stone-200/60 max-w-md mx-auto lg:mx-0">
               <img
-                src={config.developerImage || new URL('../assets/images/shantanu_pawar_profile_1784822762058.jpg', import.meta.url).href}
+                src={config.developerImage || shantanuProfileImg}
                 alt={config.developerName}
                 referrerPolicy="no-referrer"
                 className="w-12 h-12 rounded-full object-cover border-2 border-white shadow-sm ring-2 ring-emerald-500/50"
@@ -172,7 +174,7 @@ export const Hero: React.FC<HeroProps> = ({ config, onOpenContact, onOpenEstimat
               >
                 {/* AFTER Image (Clean Aesthetic New Site) - FULL BACKGROUND */}
                 <div className="absolute inset-0 bg-slate-900 text-white p-6 flex flex-col justify-between bg-cover bg-center"
-                     style={{ backgroundImage: `url('/src/assets/images/web_case_study_1_1784814502063.jpg')` }}>
+                     style={{ backgroundImage: `url(${caseStudy1Img})` }}>
                   <div className="bg-slate-900/80 backdrop-blur-md p-3 rounded-lg border border-white/20 max-w-xs">
                     <span className="text-[10px] font-bold tracking-widest uppercase text-emerald-400">AFTER • CLEAN & HIGH CONVERTING</span>
                     <h4 className="text-sm font-bold text-white mt-1">Sleek Aesthetic & Instant Booking</h4>

@@ -1,9 +1,13 @@
 import { PortfolioConfig, CaseStudy, Testimonial, ProcessStep, FeatureOption, IndianPricingPlan, AddOnService, MaintenancePlan } from '../types';
+import shantanuProfileImg from '../assets/images/shantanu_pawar_profile_1784822762058.jpg';
+import caseStudy1Img from '../assets/images/web_case_study_1_1784814502063.jpg';
+import caseStudy2Img from '../assets/images/web_case_study_2_1784814515771.jpg';
+import caseStudy3Img from '../assets/images/web_case_study_3_1784814529688.jpg';
 
 export const DEFAULT_PORTFOLIO_CONFIG: PortfolioConfig = {
   developerName: 'Shantanu Pawar',
   businessName: 'Shree Web Studio',
-  developerImage: new URL('../assets/images/shantanu_pawar_profile_1784822762058.jpg', import.meta.url).href,
+  developerImage: shantanuProfileImg,
   tagline: 'I build clean, high-converting websites to help businesses grow online in India.',
   subtagline: 'Combining aesthetic minimalist design, mobile friendliness, WhatsApp integration, and Google Maps setup to turn local visitors into paying customers.',
   bio: 'Specialized web developer helping Indian businesses, local services, and brands grow online with value-based pricing and fast turnaround.',
@@ -187,7 +191,7 @@ export const INITIAL_CASE_STUDIES: CaseStudy[] = [
     title: 'Aura Dental & Facial Aesthetics',
     clientName: 'Dr. Elena Rostova',
     industry: 'Medical & Health',
-    image: '/src/assets/images/web_case_study_1_1784814502063.jpg',
+    image: caseStudy1Img,
     badge: '+210% Online Patient Bookings',
     results: {
       conversionBoost: '+210%',
@@ -207,8 +211,8 @@ export const INITIAL_CASE_STUDIES: CaseStudy[] = [
       'Sub-Second Page Load Speed on 4G Mobile'
     ],
     devicePreviews: {
-      desktop: '/src/assets/images/web_case_study_1_1784814502063.jpg',
-      mobile: '/src/assets/images/web_case_study_1_1784814502063.jpg'
+      desktop: caseStudy1Img,
+      mobile: caseStudy1Img
     }
   },
   {
@@ -216,7 +220,7 @@ export const INITIAL_CASE_STUDIES: CaseStudy[] = [
     title: 'Klay & Studio Artisan Ceramics',
     clientName: 'Julian & Sarah Vance',
     industry: 'E-commerce',
-    image: '/src/assets/images/web_case_study_2_1784814515771.jpg',
+    image: caseStudy2Img,
     badge: '3.4x Online Sales Growth',
     results: {
       conversionBoost: '+185%',
@@ -236,8 +240,8 @@ export const INITIAL_CASE_STUDIES: CaseStudy[] = [
       'SEO Optimized for High-Intent Handmade Search Terms'
     ],
     devicePreviews: {
-      desktop: '/src/assets/images/web_case_study_2_1784814515771.jpg',
-      mobile: '/src/assets/images/web_case_study_2_1784814515771.jpg'
+      desktop: caseStudy2Img,
+      mobile: caseStudy2Img
     }
   },
   {
@@ -245,7 +249,7 @@ export const INITIAL_CASE_STUDIES: CaseStudy[] = [
     title: 'Vanguard Legal & Corporate Partners',
     clientName: 'Marcus Thorne, Esq.',
     industry: 'Legal & SaaS',
-    image: '/src/assets/images/web_case_study_3_1784814529688.jpg',
+    image: caseStudy3Img,
     badge: '4.2x Corporate Retainer Leads',
     results: {
       conversionBoost: '+240%',
@@ -265,8 +269,8 @@ export const INITIAL_CASE_STUDIES: CaseStudy[] = [
       'Clean Typography Layout for Articles & Legal Insights'
     ],
     devicePreviews: {
-      desktop: '/src/assets/images/web_case_study_3_1784814529688.jpg',
-      mobile: '/src/assets/images/web_case_study_3_1784814529688.jpg'
+      desktop: caseStudy3Img,
+      mobile: caseStudy3Img
     }
   }
 ];

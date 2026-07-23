@@ -1,6 +1,5 @@
 import React from 'react';
-
-const logoImg = new URL('../assets/images/shree_logo_1784821951473.jpg', import.meta.url).href;
+import logoImg from '../assets/images/shree_logo_1784821951473.jpg';
 
 interface LogoProps {
   className?: string;

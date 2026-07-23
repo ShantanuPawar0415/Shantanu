@@ -2,6 +2,7 @@ import React from 'react';
 import { ArrowUp, Mail, Phone, MapPin, MessageSquare, PhoneCall } from 'lucide-react';
 import { PortfolioConfig } from '../types';
 import { Logo } from './Logo';
+import shantanuProfileImg from '../assets/images/shantanu_pawar_profile_1784822762058.jpg';
 
 interface FooterProps {
   config: PortfolioConfig;
@@ -27,7 +28,7 @@ export const Footer: React.FC<FooterProps> = ({ config, onOpenContact }) => {
 
             <div className="flex items-center gap-3 p-2.5 rounded-xl bg-slate-800/80 border border-slate-700/80 max-w-sm">
               <img
-                src={config.developerImage || new URL('../assets/images/shantanu_pawar_profile_1784822762058.jpg', import.meta.url).href}
+                src={config.developerImage || shantanuProfileImg}
                 alt={config.developerName}
                 className="w-9 h-9 rounded-full object-cover ring-2 ring-emerald-500/80 shrink-0"
               />

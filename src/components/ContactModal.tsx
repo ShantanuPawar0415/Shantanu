@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { X, Calendar, Clock, Send, CheckCircle2, ShieldCheck, PhoneCall, Sparkles, MessageSquare } from 'lucide-react';
 import { PortfolioConfig, AuditResult } from '../types';
+import shantanuProfileImg from '../assets/images/shantanu_pawar_profile_1784822762058.jpg';
 
 interface ContactModalProps {
   isOpen: boolean;
@@ -116,7 +117,7 @@ export const ContactModal: React.FC<ContactModalProps> = ({
               <div className="flex items-center justify-between flex-wrap gap-3">
                 <div className="flex items-center gap-3">
                   <img
-                    src={config.developerImage || new URL('../assets/images/shantanu_pawar_profile_1784822762058.jpg', import.meta.url).href}
+                    src={config.developerImage || shantanuProfileImg}
                     alt={config.developerName}
                     className="w-10 h-10 rounded-full object-cover ring-2 ring-emerald-500/80 shrink-0"
                   />
