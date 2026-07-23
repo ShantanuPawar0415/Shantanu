@@ -1,0 +1,6 @@
+{
+  "name": "Shree Web Studio",
+  "description": "Clean, high-converting websites for businesses in India by Shantanu Pawar at Shree Web Studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
